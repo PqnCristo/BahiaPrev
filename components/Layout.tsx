@@ -17,7 +17,7 @@ const Layout: React.FC<LayoutProps> = ({ user, onLogout }) => {
 
       {/* Main Content Area */}
       <main className="flex-1 ml-0 lg:ml-72 p-4 lg:p-8 transition-all duration-300">
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <Outlet />
         </div>
       </main>
